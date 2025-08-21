@@ -1,0 +1,14 @@
+{
+  "name": "carspecs-india",
+  "version": "1.0.0",
+  "description": "Indian Car Information Platform - HTML, CSS, JavaScript",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 3000",
+    "dev": "python3 -m http.server 3000"
+  },
+  "keywords": ["cars", "india", "specifications", "automotive"],
+  "author": "",
+  "license": "MIT",
+  "type": "module"
+}
